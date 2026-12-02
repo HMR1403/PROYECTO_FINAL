@@ -22,16 +22,16 @@ def trasnformacion_datos(df: pd.DataFrame):
 
     return df
 
-def detectar_nulos(df: pd.DataFrame):
+def detectar_nulos(df:pd.DataFrame):
 
     #Datos nulos por columna
     print(df.isnull().sum())
 
     #Total de datos nulos
-    print(df.isnull().sum().sum())
+    print(df.isnull.sum())
 
     #Porcentaje de datos nulos
-    print(df.isnull().sum() / len(df) * 100)
+    print(df.isnull.sum() / len(df) * 100)
 
 def detectar_categorias(df: pd.DataFrame):
 
