@@ -29,7 +29,8 @@ def trasnformacion_datos(df: pd.DataFrame):
 
     #Comprobar tipos de datos
     print(df.dtypes)
-
+    df = df.dropna(thresh=5)
+    
     return df
 
 def detectar_nulos(df: pd.DataFrame):
