@@ -4,11 +4,13 @@ import pandas as pd
 
 BD = "base_redes_sociales"
 ARCHIVO_CSV = "datos_redes_sociales_limpio.csv"
+SERVER = ".\\SQLEXPRESS"
+DRIVER = "{ODBC Driver 18 for SQL Server}"
 
 def conectar():
     conexion = pyodbc.connect(
-        "DRIVER={ODBC Driver 18 for SQL Server};"
-        "SERVER=.\\SQLEXPRESS;"
+        f"DRIVER={DRIVER};"
+        f"SERVER={SERVER};"
         f"DATABASE={BD};"
         "Trusted_Connection=yes;"
         "TrustServerCertificate=yes;"
