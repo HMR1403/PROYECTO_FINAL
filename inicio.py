@@ -41,7 +41,7 @@ def extraer_datos():
         "estado_emocional": []
     }
 
-    registros_objetivo = 400 # En los datos se encuentran un total de 1000 los cuales si tarda un tiempo en encontralos asi que lo redujimos para acelerar un poco
+    registros_objetivo = 350 # En los datos se encuentran un total de 1000 los cuales si tarda un tiempo en encontralos asi que lo redujimos para acelerar un poco
     intentos_sin_cambios = 0 # Para parar el proceso si no se está accediendo a los datos
 
     while len(datos["id"]) < registros_objetivo and intentos_sin_cambios < 15:
