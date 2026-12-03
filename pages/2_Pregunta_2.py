@@ -196,4 +196,7 @@ def render():
         hide_index=True,
         width="stretch"
     )
+
+if __name__ == "__main__":
+    render()
     # Alexei Garcia Escobar 951
