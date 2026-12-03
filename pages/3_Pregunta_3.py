@@ -82,5 +82,5 @@ def dashboard():
     st.plotly_chart(grafica, width="stretch")
     st.dataframe(resumen.round(1), hide_index=True)
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     dashboard()
