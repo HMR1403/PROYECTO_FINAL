@@ -16,7 +16,7 @@ python -m pip install pandas selenium webdriver-manager pyodbc streamlit plotly
 
 Y otros paquetes que usara pero que ya vienen por defecto son: tkinter, logging, subprocess, sys, time y pathlib
 
-Es necesario tener SQL Server en su dispositivo para poder crear la base de datos con la información que contiene el archivo ped_proyectofinal_bd.sql, debe de abrir el archivo anterior en SQL Server y ejecutarlo antes de la primera carga. Una vez creado debe de guardar el nombre de su servidor y cambiar en el archivo ped_proyectofinal_sql_carga en el principio donde se menciona SERVER = "" por el nombre de su servidor.
+Es necesario tener SQL Server en su dispositivo para poder crear la base de datos con la información que contiene el archivo ped_proyectofinal_bd.sql, debe de abrir el archivo anterior en SQL Server y ejecutarlo antes de la primera carga. Una vez creado debe de guardar el nombre de su servidor y cambiar en el archivo ped_proyectofinal_sql_carga.py en el principio donde se menciona SERVER = "" por el nombre de su servidor.
 
 Si ha cumplido con lo anterior podemos empezar:
 
