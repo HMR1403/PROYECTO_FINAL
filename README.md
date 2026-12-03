@@ -10,7 +10,7 @@ Los paquetes externos que necesitara instalar son:
 5. streamlit
 6. plotly
 
-puede instalarlos con el siguiente comando:
+puede instalarlos con el siguiente comando desde la terminal:
 python -m pip install pandas selenium webdriver-manager pyodbc streamlit plotly
 
 
