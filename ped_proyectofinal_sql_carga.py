@@ -3,7 +3,7 @@ import pandas as pd
 
 
 BD = "base_redes_sociales"
-ARCHIVO_CSV = "datos_redes_sociales_limpio.csv"
+ARCHIVO_CSV = "datos_redes_sociales_limpios.csv"
 SERVER = ".\\SQLEXPRESS"
 DRIVER = "{ODBC Driver 18 for SQL Server}"
 
