@@ -36,7 +36,7 @@ La opción 4 es la más valiosa ya que presenta los dashboards/respuestas a nues
 
 Cumplido y revisado lo anterior ya puede cerrar todos los programas
 
-NOTAS:
+NOTAS A CONSIDERAR:
 
 Si la conexión con la base de datos no es posible por drivers, cambie el driver en el archivo ped_proyectofinal_sql_carga.py en la parte del principio donde se menciona DRIVER = "" por la opción de su dispositivo
 
@@ -44,4 +44,4 @@ Se necesita tener instalado Google Chrome con acceso a internet si realizara la 
 
 Ejecute la opción 3 una sola vez para el mismo conjunto de datos, si repite la carga, SQL Server detectará los IDs duplicados lo que le mandara un error en la consola. Para volver a ver los resultados, basta con la opción 4.
 
-Si opto por extraer los datos, considere que en la página debe de hacer scroll para que puedan cargar más datos y extraerlos.
+Si opto por extraer los datos, considere que en la página debe de hacer scroll para que puedan cargar más datos y extraerlos, además de que debe de prestar atención en la consola para saber cuando termino la extracción y cerrar la página de extracción para continuar.
