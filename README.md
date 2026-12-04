@@ -46,4 +46,4 @@ Ejecute la opción 3 una sola vez para el mismo conjunto de datos, si repite la 
 
 Si opto por extraer los datos, considere que en la página debe de hacer scroll para que puedan cargar más datos y extraerlos, además de que debe de prestar atención en la consola para saber cuando termino la extracción y cerrar la página de extracción para continuar.
 
-Es necesario estar conectado a la base de datos sql para ver los dashboard, de lo contrario dara error de conexion
+Es necesario estar conectado a la base de datos sql para ver los dashboard, no solamente crear la base, de lo contrario dara error de conexion
