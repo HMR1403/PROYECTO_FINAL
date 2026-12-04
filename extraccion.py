@@ -99,6 +99,8 @@ def extraer_datos():
 
         time.sleep(2) # Otro descanso
 
+    navegador.quit()
+ 
     return datos # Después de la extracción, devolvemos lo que extraimos
 
 
