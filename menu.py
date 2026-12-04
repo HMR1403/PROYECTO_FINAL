@@ -28,7 +28,7 @@ def crear_menu():
     # Función importante encargada de ejecutar los apartados solicitados, con comprobación de errores mientras vemos como se desarrolla el código
     def mostrar_estado(opcion):
         if opcion == "1. Extraer datos":
-            from inicio import extraer_datos
+            from extraccion import extraer_datos
 
             estado.set("Extrayendo datos de Kaggle...")
             ventana.update_idletasks()
