@@ -33,7 +33,7 @@ def cargar_datos():
 
 
 st.set_page_config(layout="wide")
-st.title("Redes sociales y emociones")
+st.title("Los usuarios y las plataformas")
 st.write("Análisis del comportamiento de los usuarios")
 
 try:
