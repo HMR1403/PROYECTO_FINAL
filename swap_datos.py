@@ -25,4 +25,4 @@ def acomodar_datos(df: pd.DataFrame): #cambiar nombre
 
     # Eliminar columna de apoyo
     df = df.drop(columns=["ayudador_de_pibes"])
-    return df #Desúes de ña correccion, devolvemos lo corregido
+    return df #Despues de la correccion, devolvemos lo corregido
