@@ -1,7 +1,7 @@
 import pyodbc
 import pandas as pd
-
-
+#No sabes cual es tu driver? utiliza este print para averiguralo
+#print(pyodbc.drivers())
 BD = "base_redes_sociales"
 ARCHIVO_CSV = "datos_redes_sociales_limpios.csv"
 SERVER = ".\\SQLEXPRESS"
