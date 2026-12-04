@@ -1,21 +1,39 @@
 import streamlit as st
 
 
+ruta_imagen = Path(__file__).resolve().parent / "imagenes" / "portada_redes.jpg"
+
 st.set_page_config(
         page_title="Análisis de emociones y redes sociales",
         page_icon="📊",
         layout="wide"
     )
 
+_, centro, _ = st.columns([1, 2, 1])
+with centro:
+    st.image(str(ruta_imagen), width="stretch")
+
 st.title("Uso de redes sociales y emociones")
-st.write(
-    "Proyecto final de la materia Programación para la Extracción de Datos.\nHecho por: \n"
-    "Hector Malaga Rodriguez\n"
-    "Kevin Alonso Mariscal Ramirez\n"
-    "Alexei Garcia Escobar\n"
-    "Juan Carlos Cortez Ornelas.\n"
-    "Exploramos cómo se relacionan los hábitos de uso de redes sociales "
-    "con las interacciones diarias y las emociones registradas."
+
+st.markdown("""
+**¿Qué cuenta una hora en redes sociales sobre la persona que la pasa ahí?**
+Dos personas pueden dedicar el mismo tiempo a sus redes y vivir esa hora
+de maneras distintas. Una puede usarla para conversar por mensajes y la otra
+para compartir publicaciones. Incluso entre quienes señalan la misma plataforma
+como su favorita, los hábitos y las emociones que reportan pueden variar.
+
+En este proyecto exploramos esas diferencias a través de tres preguntas.
+Primero observamos qué plataformas destacan entre los usuarios y cuánto tiempo
+dedican a las redes. Después comparamos las emociones que aparecen con mayor
+frecuencia en distintos rangos de tiempo de uso. Por último, nos acercamos a
+una actividad cotidiana: ¿cómo cambian las publicaciones y los mensajes diarios
+entre grupos de edad que prefieren una misma red social?
+""")
+
+st.caption(
+    "Proyecto final de Programación para la Extracción de Datos · "
+    "Héctor Málaga Rodríguez, Kevin Alonso Mariscal Ramírez, "
+    "Alexei García Escobar y Juan Carlos Cortez Ornelas."
 )
 
 st.subheader("¿De dónde vienen los datos?")
