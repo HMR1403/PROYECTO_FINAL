@@ -3,7 +3,6 @@ import streamlit as st
 import plotly.express as px
 from ped_proyectofinal_sql_carga import conectar
 
-st.set_page_config(page_title="Redes Sociales y Emociones", layout="wide")
 
 @st.cache_data
 def cargar():
