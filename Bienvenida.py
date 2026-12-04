@@ -1,4 +1,5 @@
 import streamlit as st
+from pathlib import Path
 
 
 ruta_imagen = Path(__file__).resolve().parent / "imagenes" / "portada_redes.jpg"
