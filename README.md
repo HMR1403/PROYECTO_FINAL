@@ -45,3 +45,5 @@ Se necesita tener instalado Google Chrome con acceso a internet si realizara la 
 Ejecute la opción 3 una sola vez para el mismo conjunto de datos, si repite la carga, SQL Server detectará los IDs duplicados lo que le mandara un error en la consola. Para volver a ver los resultados, basta con la opción 4.
 
 Si opto por extraer los datos, considere que en la página debe de hacer scroll para que puedan cargar más datos y extraerlos, además de que debe de prestar atención en la consola para saber cuando termino la extracción y cerrar la página de extracción para continuar.
+
+Es necesario estar conectado a la base de datos sql para ver los dashboard, de lo contrario dara error de conexion
