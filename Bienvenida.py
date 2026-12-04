@@ -24,8 +24,8 @@ para compartir publicaciones. Incluso entre quienes señalan la misma plataforma
 como su favorita, los hábitos y las emociones que reportan pueden variar.
 
 En este proyecto exploramos esas diferencias a través de tres preguntas.
-Primero observamos qué plataformas destacan entre los usuarios y cuánto tiempo
-dedican a las redes. Después comparamos las emociones que aparecen con mayor
+Primero observamos que emociones se encuentran en las distintas redes sociales.
+ Después comparamos las emociones que aparecen con mayor
 frecuencia en distintos rangos de tiempo de uso. Por último, nos acercamos a
 una actividad cotidiana: ¿cómo cambian las publicaciones y los mensajes diarios
 entre grupos de edad que prefieren una misma red social?
