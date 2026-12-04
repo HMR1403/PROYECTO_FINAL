@@ -1,6 +1,6 @@
 Bienvenido a nuestro proyecto final de Programación para la Extracción de Datos, donde pondremos en practica lo aprendido durante el semestre. El proyecto analiza cómo se relacionan el uso diario de redes sociales, las interacciones y las emociones registradas.
 
-Para empezar, descargue el repositorio desde GitHub, descomprima el ZIP y abra en PyCharm la carpeta que contiene menu.py. Configure un entorno virtual con Python 3.13 que es la versión utilizada por el equipo (la compatibilidad con versiones posteriores también es aceptable).
+Para empezar, descargue el repositorio desde GitHub, descomprima el ZIP y abra en PyCharm la carpeta que contiene menu.py. Configure un entorno virtual con Python 3.13 que es la versión utilizada por el equipo (la compatibilidad con otras versiones queda en duda).
 
 Los paquetes externos que necesitara instalar son:
 1. pandas
