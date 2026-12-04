@@ -28,7 +28,7 @@ Ejecute únicamente el archivo menu.py que le abrirá el menú principal de nave
 
 La opción 1 realizara el proceso de web scraping para obtener los datos en la página de Kaggle, probablemente es el más tardado (tomando de entre 5-20 min) por lo que puede tomar los datos que ya recolectamos en datos_redes_sociales.csv y utilizarlos para las demás secciones, solo colóquelos al mismo nivel de todos los archivos.
 
-La opción 2 limpiara los datos de datos_redes_sociales.csv (sea el que genero en el punto 1 o el que esta precargado), lo que generara un archivo nuevo llamado datos_redes_sociales_limpios.csv que se utilizara si o si en la carga a SQL.
+La opción 2 limpiara los datos de datos_redes_sociales.csv (sea el que genero en el punto 1 o el que esta precargado), lo que generara un archivo nuevo llamado datos_redes_sociales_limpios.csv que se utilizara en la carga a SQL.
 
 La opción 3 subirá los datos limpios a la base de datos que creo al principio que después serán usados para los dashboards, utilizando la normalización de datos en 3 tablas para manejar relaciones entre datos.
 
